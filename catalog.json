@@ -5,7 +5,7 @@
       "id": "net",
       "name": "Network + camera fixes",
       "desc": "Big network sends work (Lighthouse needs this). New 2DS XL camera picture the right way up, brighter indoors. Shows +patched (wifi, cam) in About.",
-      "bps": "https://github.com/blankedblaze-a11y/Borealis-Catalog/releases/download/beta8-v0.1.7/net.bps",
+      "bps": "https://raw.githubusercontent.com/blankedblaze-a11y/Borealis-Catalog/main/net.bps",
       "bps_sha256": "88e22fce028bf4c0e008e731136f1b50838dc77f7d70dee18bf5acb20cc689f7",
       "result_sha256": "f2e6cc598879e3a0ff4a133a3bd1937922912530fe8d5b328042d589785e5d83"
     }
